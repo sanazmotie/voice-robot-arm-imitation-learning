@@ -7,7 +7,6 @@ An **SO-101 robot arm** that learns pick-and-place, stacking and pushing from hu
 Built in two days by team **pulp_friction** at **Physical Education Vol. 1**, the Mosaico physical AI hackathon
 at Albert School, Milan (27–29 November 2026).
 
-**Team:** Sanaz Motie · Ana Vuksanovic · Gabriele Boscarini
 
 This repo holds only what we wrote. It builds on the official hackathon repo,
 [mosaico-labs/hackathon-physical-education-vol1](https://github.com/mosaico-labs/hackathon-physical-education-vol1),
@@ -89,5 +88,3 @@ Copy the scripts into the `laptop/` folder of the official repo and run them fro
 - **Shared data is powerful, but check it first.** Cameras, calibration and image sizes must match.
 - **Voice needs a safety layer** that doesn’t wait for the LLM.
 
-## Thanks
-To Mosaico, ElevenLabs, the mentors and Albert School for the opportunity to be there and learn.
