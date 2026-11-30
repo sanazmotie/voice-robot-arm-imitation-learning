@@ -1,0 +1,23 @@
+# secrets and machine-specific settings: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+voice_agent_ids.json
+
+# robot data, models and logs (large, or may contain voices and faces)
+data/
+data_discarded/
+outputs/
+checks/
+*.log
+*.parquet
+*.safetensors
+*.mp4
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
